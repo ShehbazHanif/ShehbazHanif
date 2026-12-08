@@ -95,8 +95,7 @@ I'm a Full Stack & Frontend Developer specializing in React.js, Node.js, Express
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ShehbazHanif&show_icons=true&theme=radical" alt="Shahbaz's GitHub stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ShehbazHanif&theme=radical" alt="Shahbaz's GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=ShehbazHanif&theme=radical" alt="Shahbaz's GitHub streak" />
 </div>
 
 ## 📫 Connect with Me
@@ -114,11 +113,6 @@ I'm a Full Stack & Frontend Developer specializing in React.js, Node.js, Express
 </div>
 
 ---
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=ShehbazHanif&theme=radical" alt="Shahbaz's GitHub streak" />
-</div>
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=ShehbazHanif&color=blueviolet" alt="Profile views" />
