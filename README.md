@@ -114,6 +114,11 @@ I'm a Full Stack & Frontend Developer specializing in React.js, Node.js, Express
 </div>
 
 ---
+## 📊 GitHub Stats
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=ShehbazHanif&theme=radical" alt="Shahbaz's GitHub streak" />
+</div>
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=ShehbazHanif&color=blueviolet" alt="Profile views" />
